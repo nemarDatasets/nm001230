@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Theo O. J. Gründler": {},
+    "James F. Cavanagh": {},
+    "Christina M. Figueroa": {},
+    "Michael J. Frank": {},
+    "John J. B. Allen": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.neuropsychologia.2009.03.010",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001230",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001230",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
+  "license": "PDDL",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.85 GB (94 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 46 participants performing a flanker task, originally collected to study error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. The deposit is a BIDS derivative conversion of continuous Neuroscan recordings (500 Hz, 64 EEG channels plus HEOG, VEOG and EKG) to BrainVision format. It includes 35 unprocessed recordings and 11 recordings previously preprocessed in Neuroscan.",
+  "methods_description": "Continuous Neuroscan .cnt EEG was recorded at 500 Hz (64 EEG channels plus HEOG, VEOG and EKG; 66 channels without EKG in the preprocessed files) during a flanker task. The files were converted to BIDS BrainVision binary_float32 format with MNE-BIDS. Truncated sample counts in the headers of 5 preprocessed files were restored from event-table byte offsets.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Obsessive-Compulsive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "error-related negativity"
+    },
+    {
+      "term": "Neuroscan"
+    }
+  ],
+  "source_hash": "d6a951598c1f627c7011cba57e51ca197fb218bec48c35b4d1b7870a549fad7f"
+}

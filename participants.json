@@ -1,0 +1,49 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex (Info.xlsx: 1=F, 2=M)",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "oci_r_score": {
+    "Description": "Obsessive-Compulsive Inventory-Revised total score"
+  },
+  "oci_group": {
+    "Description": "OCI-R symptom group (Info.xlsx OCI Group3)",
+    "Levels": {
+      "low_oc": "Low OC symptoms",
+      "medium_oc": "Intermediate OC group",
+      "high_oc": "High OC symptoms (OCI-R >= 21)"
+    }
+  },
+  "bdi_score": {
+    "Description": "Beck Depression Inventory score"
+  },
+  "tai_score": {
+    "Description": "Spielberger Trait Anxiety Inventory score"
+  },
+  "sai_score": {
+    "Description": "Spielberger State Anxiety Inventory score"
+  },
+  "bis_score": {
+    "Description": "Behavioral Inhibition System (BIS) score"
+  },
+  "bas_total": {
+    "Description": "Behavioral Activation System (BAS) total score"
+  },
+  "source_variant": {
+    "Description": "Upstream Neuroscan file type per ORIGINAL_README.rtf",
+    "Levels": {
+      "flankers_raw": "Unprocessed *flankers.cnt",
+      "flankers_ready": "Neuroscan-preprocessed *flankers_ready.cnt (electrode interpolation / bad-segment markers)"
+    }
+  }
+}

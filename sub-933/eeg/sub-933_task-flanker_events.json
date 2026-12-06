@@ -1,0 +1,39 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "Neuroscan trigger / keypad event preserved from source .cnt",
+    "Levels": {
+      "110": "Error feedback screen 'WRONG' (DMDX_Codes_Flankers_Only.rtf)",
+      "111": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "112": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "113": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "114": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "12": "not documented upstream",
+      "13": "not documented upstream",
+      "20": "Letters resting-state RSA 1st half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "21": "Letters resting-state RSA 1st half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "22": "Letters resting-state RSA break marker (DMDX_Codes_Flankers_Only.rtf)",
+      "23": "Letters resting-state RSA 2nd half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "24": "Letters resting-state RSA 2nd half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "25": "not documented upstream",
+      "5": "Letters 2-min asymmetry cue (DMDX_Codes_Flankers_Only.rtf)",
+      "50": "Fixation asterisk marker across trial blocks (DMDX_Codes_Flankers_Only.rtf)",
+      "BAD_0": "Neuroscan artifact/bad segment marker preserved from source .cnt",
+      "KeyPad Response 1": "Right button response (Step1_PreProc.m)",
+      "KeyPad Response 2": "Left button response (Step1_PreProc.m)"
+    }
+  }
+}

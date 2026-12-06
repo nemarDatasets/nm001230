@@ -1,0 +1,19 @@
+{
+  "TaskName": "flanker",
+  "Manufacturer": "Neuroscan",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1134.998,
+  "RecordingType": "continuous",
+  "EEGReference": "online reference between Cz and CPz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Letter flanker task (e.g., QQQQQ/QQOQQ) with response-hand reversals across blocks to elicit ERN and conflict monitoring."
+}

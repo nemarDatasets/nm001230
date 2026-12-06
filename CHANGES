@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Clean BIDS BrainVision derivative release (PDDL) converted from all 46 Neuroscan .cnt recordings with psychometric covariates (free-text medication notes omitted) and repaired ready-file sample counts.

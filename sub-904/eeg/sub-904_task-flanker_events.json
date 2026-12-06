@@ -1,0 +1,80 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "Neuroscan trigger / keypad event preserved from source .cnt",
+    "Levels": {
+      "11": "not documented upstream",
+      "110": "Error feedback screen 'WRONG' (DMDX_Codes_Flankers_Only.rtf)",
+      "111": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "112": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "113": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "114": "Practice/intro flanker letter string KR (111-114, DMDX_Codes_Flankers_Only.rtf)",
+      "121": "Flanker letter-string stimulus code 121 (congruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "122": "Flanker letter-string stimulus code 122 (incongruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "123": "Flanker letter-string stimulus code 123 (incongruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "124": "Flanker letter-string stimulus code 124 (congruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "125": "Flanker letter-string stimulus code 125 (congruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "126": "Flanker letter-string stimulus code 126 (incongruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "127": "Flanker letter-string stimulus code 127 (incongruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "128": "Flanker letter-string stimulus code 128 (congruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "13": "not documented upstream",
+      "131": "Flanker letter-string stimulus code 131 (congruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "132": "Flanker letter-string stimulus code 132 (incongruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "133": "Flanker letter-string stimulus code 133 (incongruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "134": "Flanker letter-string stimulus code 134 (congruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "135": "Flanker letter-string stimulus code 135 (congruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "136": "Flanker letter-string stimulus code 136 (incongruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "137": "Flanker letter-string stimulus code 137 (incongruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "138": "Flanker letter-string stimulus code 138 (congruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "141": "Flanker letter-string stimulus code 141 (congruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "142": "Flanker letter-string stimulus code 142 (incongruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "143": "Flanker letter-string stimulus code 143 (incongruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "144": "Flanker letter-string stimulus code 144 (congruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "145": "Flanker letter-string stimulus code 145 (congruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "146": "Flanker letter-string stimulus code 146 (incongruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "147": "Flanker letter-string stimulus code 147 (incongruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "148": "Flanker letter-string stimulus code 148 (congruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "151": "Flanker letter-string stimulus code 151 (congruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "152": "Flanker letter-string stimulus code 152 (incongruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "153": "Flanker letter-string stimulus code 153 (incongruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "154": "Flanker letter-string stimulus code 154 (congruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "155": "Flanker letter-string stimulus code 155 (congruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "156": "Flanker letter-string stimulus code 156 (incongruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "157": "Flanker letter-string stimulus code 157 (incongruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "158": "Flanker letter-string stimulus code 158 (congruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "161": "Flanker letter-string stimulus code 161 (congruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "162": "Flanker letter-string stimulus code 162 (incongruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "163": "Flanker letter-string stimulus code 163 (incongruent, required response=left, block mapping=forwards; Step1_PreProc.m)",
+      "164": "Flanker letter-string stimulus code 164 (congruent, required response=right, block mapping=forwards; Step1_PreProc.m)",
+      "165": "Flanker letter-string stimulus code 165 (congruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "166": "Flanker letter-string stimulus code 166 (incongruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "167": "Flanker letter-string stimulus code 167 (incongruent, required response=right, block mapping=backwards; Step1_PreProc.m)",
+      "168": "Flanker letter-string stimulus code 168 (congruent, required response=left, block mapping=backwards; Step1_PreProc.m)",
+      "20": "Letters resting-state RSA 1st half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "21": "Letters resting-state RSA 1st half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "22": "Letters resting-state RSA break marker (DMDX_Codes_Flankers_Only.rtf)",
+      "23": "Letters resting-state RSA 2nd half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "24": "Letters resting-state RSA 2nd half marker (DMDX_Codes_Flankers_Only.rtf)",
+      "25": "not documented upstream",
+      "5": "Letters 2-min asymmetry cue (DMDX_Codes_Flankers_Only.rtf)",
+      "50": "Fixation asterisk marker across trial blocks (DMDX_Codes_Flankers_Only.rtf)",
+      "7": "not documented upstream",
+      "BAD_0": "Neuroscan artifact/bad segment marker preserved from source .cnt",
+      "KeyPad Response 1": "Right button response (Step1_PreProc.m)",
+      "KeyPad Response 2": "Left button response (Step1_PreProc.m)"
+    }
+  }
+}

@@ -23,7 +23,7 @@
   "License": "PDDL",
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "All participants gave written informed consent and the research ethics committee of the University of Arizona approved both studies. (doi:10.1016/j.neuropsychologia.2009.03.010, Methods)"
+    "All participants gave written informed consent and the research ethics committee of the University of Arizona approved both studies."
   ],
   "ReferencesAndLinks": [
     "https://huggingface.co/datasets/jalauer/Gruendler2009",

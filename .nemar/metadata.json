@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
+  "description": "EEG recordings from 46 participants performing a flanker task, originally collected to study error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. The deposit converts continuous Neuroscan recordings (64 EEG channels plus HEOG, VEOG and, in most files, EKG; 500 Hz) to BIDS BrainVision format. It includes 35 unprocessed recordings and 11 recordings previously preprocessed in Neuroscan.",
+  "methods_description": "Continuous Neuroscan .cnt EEG was recorded at 500 Hz (64 EEG channels plus HEOG, VEOG and EKG) during a flanker task. Files were converted to BrainVision binary_float32 using MNE-BIDS. Truncated sample counts in five preprocessed files were restored from event-table byte offsets.",
+  "license": "PDDL",
+  "dataset_type": "derivative",
   "authors": {
     "Theo O. J. Gründler": {},
     "James F. Cavanagh": {},
@@ -8,6 +13,25 @@
     "Michael J. Frank": {},
     "John J. B. Allen": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Obsessive-Compulsive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "error-related negativity"
+    },
+    {
+      "term": "performance monitoring"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.neuropsychologia.2009.03.010",
@@ -25,14 +49,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
-  "license": "PDDL",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.85 GB (94 files)"
   ],
@@ -45,26 +66,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG recordings from 46 participants performing a flanker task, originally collected to study error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. The deposit is a BIDS derivative conversion of continuous Neuroscan recordings (500 Hz, 64 EEG channels plus HEOG, VEOG and EKG) to BrainVision format. It includes 35 unprocessed recordings and 11 recordings previously preprocessed in Neuroscan.",
-  "methods_description": "Continuous Neuroscan .cnt EEG was recorded at 500 Hz (64 EEG channels plus HEOG, VEOG and EKG; 66 channels without EKG in the preprocessed files) during a flanker task. The files were converted to BIDS BrainVision binary_float32 format with MNE-BIDS. Truncated sample counts in the headers of 5 preprocessed files were restored from event-table byte offsets.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Obsessive-Compulsive Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
-    },
-    {
-      "term": "flanker task"
-    },
-    {
-      "term": "error-related negativity"
-    },
-    {
-      "term": "Neuroscan"
-    }
-  ],
-  "source_hash": "d6a951598c1f627c7011cba57e51ca197fb218bec48c35b4d1b7870a549fad7f"
+  "source_hash": "2f72b59cd5a4e883a5af0bc3e453475ff4d0e763a085277420f1ef34d1de21e4"
 }

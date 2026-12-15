@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "Authors": [
-    "Theo O. J. Gründler",
+    "Theo O. J. Gr\u00fcndler",
     "James F. Cavanagh",
     "Christina M. Figueroa",
     "Michael J. Frank",
@@ -21,7 +21,7 @@
     }
   ],
   "License": "PDDL",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "All participants gave written informed consent and the research ethics committee of the University of Arizona approved both studies."
   ],
@@ -29,5 +29,5 @@
     "https://huggingface.co/datasets/jalauer/Gruendler2009",
     "https://doi.org/10.1016/j.neuropsychologia.2009.03.010"
   ],
-  "HowToAcknowledge": "Please cite Gründler et al. (2009), Neuropsychologia 47(8-9), 1978-1987 (doi:10.1016/j.neuropsychologia.2009.03.010), and the Gruendler2009 archive."
+  "HowToAcknowledge": "Please cite Gr\u00fcndler et al. (2009), Neuropsychologia 47(8-9), 1978-1987 (doi:10.1016/j.neuropsychologia.2009.03.010), and the Gruendler2009 archive."
 }

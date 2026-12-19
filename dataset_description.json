@@ -1,33 +1,33 @@
 {
-  "Name": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "derivative",
-  "Authors": [
-    "Theo O. J. Gr\u00fcndler",
-    "James F. Cavanagh",
-    "Christina M. Figueroa",
-    "Michael J. Frank",
-    "John J. B. Allen"
-  ],
-  "GeneratedBy": [
-    {
-      "Name": "Neuroscan + MNE-BIDS BrainVision conversion (Gruendler2009)",
-      "Description": "Converted 35 unprocessed *flankers.cnt and 11 Neuroscan-preprocessed *flankers_ready.cnt (sub-945..sub-960) files to BIDS BrainVision (binary_float32, 500 Hz), repairing truncated/overflowed num_samples headers in 5 ready files using exact event-table byte offsets."
-    }
-  ],
-  "SourceDatasets": [
-    {
-      "URL": "https://huggingface.co/datasets/jalauer/Gruendler2009"
-    }
-  ],
-  "License": "PDDL",
-  "Version": "1.0.1",
-  "EthicsApprovals": [
-    "All participants gave written informed consent and the research ethics committee of the University of Arizona approved both studies."
-  ],
-  "ReferencesAndLinks": [
-    "https://huggingface.co/datasets/jalauer/Gruendler2009",
-    "https://doi.org/10.1016/j.neuropsychologia.2009.03.010"
-  ],
-  "HowToAcknowledge": "Please cite Gr\u00fcndler et al. (2009), Neuropsychologia 47(8-9), 1978-1987 (doi:10.1016/j.neuropsychologia.2009.03.010), and the Gruendler2009 archive."
+    "Name": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "Authors": [
+        "Theo O. J. Gründler",
+        "James F. Cavanagh",
+        "Christina M. Figueroa",
+        "Michael J. Frank",
+        "John J. B. Allen"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "Neuroscan + MNE-BIDS BrainVision conversion (Gruendler2009)",
+            "Description": "Converted 35 unprocessed *flankers.cnt and 11 Neuroscan-preprocessed *flankers_ready.cnt (sub-945..sub-960) files to BIDS BrainVision (binary_float32, 500 Hz), repairing truncated/overflowed num_samples headers in 5 ready files using exact event-table byte offsets."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "https://huggingface.co/datasets/jalauer/Gruendler2009"
+        }
+    ],
+    "License": "PDDL",
+    "Version": "1.0.2",
+    "EthicsApprovals": [
+        "All participants gave written informed consent and the research ethics committee of the University of Arizona approved both studies."
+    ],
+    "ReferencesAndLinks": [
+        "https://huggingface.co/datasets/jalauer/Gruendler2009",
+        "https://doi.org/10.1016/j.neuropsychologia.2009.03.010"
+    ],
+    "HowToAcknowledge": "Please cite Gründler et al. (2009), Neuropsychologia 47(8-9), 1978-1987 (doi:10.1016/j.neuropsychologia.2009.03.010), and the Gruendler2009 archive."
 }

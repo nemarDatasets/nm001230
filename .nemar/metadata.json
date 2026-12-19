@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
-  "description": "This dataset contains continuous EEG recordings from 46 participants performing a flanker task, collected to study error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. Recordings were converted from Neuroscan CNT format to BIDS BrainVision format. 35 recordings are unprocessed and 11 were previously preprocessed in Neuroscan.",
-  "methods_description": "Continuous EEG was recorded with a Neuroscan system at 500 Hz (64 EEG channels plus HEOG, VEOG and, in most recordings, EKG) during a flanker task. Original .cnt files were converted to BIDS BrainVision (binary_float32) with MNE-BIDS. Truncated sample-count headers in 5 preprocessed files were repaired using event-table byte offsets.",
+  "description": "Continuous EEG recorded with a Neuroscan system from 46 participants performing a flanker task, in a study of error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. The deposit is a BIDS derivative conversion to BrainVision format. It contains 35 unprocessed recordings and 11 recordings previously preprocessed in Neuroscan.",
+  "methods_description": "Continuous Neuroscan .cnt recordings at 500 Hz (64 EEG channels plus HEOG, VEOG and EKG; 66 channels in the preprocessed files) were converted to BIDS BrainVision binary_float32 using MNE-BIDS. Truncated sample-count headers in 5 preprocessed files were repaired using the byte offset of the event table.",
   "license": "PDDL",
   "dataset_type": "derivative",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "flanker task"
     },
     {
-      "term": "Neuroscan"
+      "term": "cognitive control"
     }
   ],
   "related_identifiers": [
@@ -64,7 +64,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "390439c9095f0632e0d1c897e20c5fb1369b88e308662148b7e39ae4907b4e79"
+  "source_hash": "ec2532bb2d9a941abd180d7fdb465653c3297173cc2f715534ed43246285d1fb"
 }
